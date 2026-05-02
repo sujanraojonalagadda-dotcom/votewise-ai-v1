@@ -204,6 +204,13 @@ votewise-ai/
 * Multi-language + voice support
 * Guided experience (not static content)
 
+
+---
+
+## 🔗 LinkedIn Post
+
+👉 https://www.linkedin.com/posts/sujan-rao-jonalagadda_promptwarsvirtual-buildwithai-promptwarsvirtual-share-7456297709092794368-0sHS
+
 ---
 
 ## 🤝 Contributing
